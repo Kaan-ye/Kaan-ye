@@ -1,12 +1,8 @@
-<h1 align="center">Hi, I'm Kaan Yiğit Ertem 👋</h1>
+<h1 align="center">Kaan Yiğit Ertem</h1>
 
 <p align="center">
-  <strong>Geophysical Engineer · Software & Data Engineering · Geospatial Analytics</strong>
-</p>
-
-<p align="center">
-  M.Sc. Student at TU Berlin · Professional experience at HERE Technologies<br>
-  Berlin, Germany
+  <strong>Software &amp; Data Engineering · Geospatial Analytics · Machine Learning</strong><br>
+  M.Sc. student at TU Berlin · Berlin, Germany
 </p>
 
 <p align="center">
@@ -15,155 +11,124 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> ·
   <a href="#professional-experience">Experience</a> ·
-  <a href="#technical-toolbox">Technical Skills</a> ·
   <a href="#selected-projects">Projects</a> ·
-  <a href="#education">Education</a>
+  <a href="#education">Education</a> ·
+  <a href="#geophysics-research">Research</a> ·
+  <a href="#technical-skills">Skills</a>
 </p>
 
 ---
 
-## About Me
+My background is in geophysical engineering. I wrote a Python tool to detect microearthquakes in seismic recordings. At **HERE Technologies**, I developed tools to compare matching algorithms and investigate where their results differed.
 
-I am a **Geophysical Engineer** pursuing an M.Sc. in **Geodesy and Geoinformation Science at Technische Universität Berlin**. My professional background in software and data engineering combines analytical thinking, geospatial technologies and practical software development.
-
-At HERE Technologies, I have worked on data quality evaluation, algorithm comparison, spatial analysis and interactive reporting. These experiences have strengthened my interest in building reliable software that turns complex technical data into meaningful insights.
-
-My academic and personal work extends across machine learning, computer vision, graph algorithms and spatial data science. I enjoy understanding the mathematical foundations of algorithms, implementing them in code and evaluating their results through experiments.
-
-| Area | Focus |
-| :--- | :--- |
-| **Software Engineering** | Software development, algorithm evaluation, testing and reproducible workflows |
-| **Data Engineering & Analytics** | Python automation, SQL, data processing, KPIs and interactive reporting |
-| **Geospatial Data Science** | Spatial databases, GIS, road networks and location intelligence |
-| **Machine Learning & Computer Vision** | Statistical learning, image processing, feature matching and 3D geometry |
+Today, I study **Geodesy and Geoinformation Science at TU Berlin**. My projects explore how algorithms work, from finding similar vectors to measuring how streets connect across a city. I use benchmarks, diagrams and interactive maps to explain how design choices affect the results.
 
 ## Professional Experience
 
 ### HERE Technologies
-**Working Student · Software & Data Engineering**  
-📍 Berlin, Germany
+**Working Student · Software & Data Engineering** · Berlin, Germany
 
-- Develop Python-based analytical workflows to evaluate data quality and compare matching algorithms implemented in Python and Java.
-- Define and analyze KPIs that support engineering decisions and enable systematic performance comparisons.
-- Investigate algorithm outputs and identify discrepancies through structured data analysis.
-- Develop interactive HTML reports and visualizations using TypeScript, JavaScript and CSS.
-- Query and analyze geospatial datasets using SQL and PostgreSQL/PostGIS.
-- Work within collaborative software development workflows involving Git, pull requests, code reviews and continuous integration.
-- Communicate technical findings and present analytical results to engineering stakeholders.
+- Built Python workflows to compare matching algorithms implemented in Python and Java, and defined key performance indicators to measure data quality.
+- Queried spatial data with SQL and PostGIS to investigate discrepancies between algorithm outputs.
+- Created interactive HTML reports with TypeScript, JavaScript and CSS, and presented findings to senior engineers every two weeks.
+- Collaborated with engineers through Git pull requests, code reviews and continuous integration.
 
-**Technologies:** Python · SQL · PostgreSQL/PostGIS · TypeScript · JavaScript · Git · CI
+### General Directorate of Highways · Republic of Türkiye
+**Summer Intern** · Trabzon, Türkiye · On-site · July 2023
 
-### GFZ Potsdam — German Research Centre for Geosciences
-**Engineering Intern**  
-📍 Potsdam, Germany · 2022
+- Conducted civil engineering laboratory experiments and processed the results.
+- Used GIS to manage, analyze and visualize spatial data for infrastructure projects.
+- Integrated GIS risk assessment tools to support infrastructure monitoring and evaluate natural hazards.
 
-- Processed and analyzed seismic recordings with Python and MATLAB.
-- Applied numerical and computational methods to geophysical datasets.
-- Gained practical experience in scientific data processing and research-oriented engineering.
+### GFZ Potsdam · German Research Centre for Geosciences
+**Engineering Intern** · Potsdam, Germany · 2022
 
-**Technologies:** Python · MATLAB · Scientific Computing · Signal Processing
+- Processed and analyzed seismic recordings with Python and MATLAB using numerical methods and signal processing techniques.
 
-## Technical Toolbox
+## Selected Projects
 
-### 🖥️ Programming & Software Development
+| Repository | What I explored |
+| :--- | :--- |
+| **[Vector Search from Scratch](https://github.com/Kaan-ye/vector-search-from-scratch)** | Implemented vector similarity search in Python and built benchmarks, tests and examples to examine search behavior. |
+| **[Machine Learning Regression Lab](https://github.com/Kaan-ye/ml-regression-lab)** | Compared a mean baseline, linear regression, Ridge, Lasso, trees and boosting on California Housing using the same data splits and metrics. Implemented gradient descent from scratch. |
+| **[Data Structures & Algorithms](https://github.com/Kaan-ye/Data-Structure-and-Algorirthms-in-Python-Java-and-C-)** | Implemented algorithms in Python, Java and C++ to compare how each language handles the same problems. |
+
+<details>
+<summary><strong>More projects in geospatial analysis, routing and computer vision</strong></summary>
+
+- **Urban Network Explorer** — Compared street connectivity and network resilience across districts in Istanbul, Berlin and Amsterdam with OSMnx, NetworkX and interactive maps.
+- **Road Hazard Mapping & Analysis** — Built a map view that updates hazard counts by severity as the user pans or zooms. The application uses Leaflet, FastAPI and PostGIS.
+- **DSA Atlas** — Created interactive visualizations of graph traversal and route selection.
+- **Photogrammetric Computer Vision** — Matched image features and used camera geometry to reconstruct 3D points by triangulation.
+
+</details>
+
+## Education
+
+### Technische Universität Berlin
+**M.Sc. in Geodesy and Geoinformation Science** · September 2024 – 2027 (expected)
+
+- **Geodata science and GIS** — Processing spatial datasets, analyzing geographic patterns and building GIS applications.
+- **Machine learning and deep learning** — Applying computational models to data analysis, including geospatial problems.
+- **Computer vision and photogrammetry** — Digital image processing, object recognition and 3D reconstruction from multiple views.
+- **Geoinformatics and geodatabases** — Managing geospatial information and writing spatial database queries.
+
+### Istanbul Technical University
+**Bachelor’s degree in Geophysics and Seismology** · 2018 – 2023
+
+🏅 **Dean’s List** · September 2023
+
+My studies combined scientific computing and signal processing with GIS, spatial analysis and geophysical modeling. I used these methods to interpret seismic measurements and characterize subsurface conditions.
+
+## Geophysics Research
+
+### Soil Classification at Bahçeköy Nursery, Istanbul
+*Undergraduate capstone · Team project · September 2022 – June 2023*
+
+Our team combined seismic and electrical measurements to classify soils at the nursery and assess subsurface conditions for potential site development.
+
+<details>
+<summary><strong>Field methods and subsurface models</strong></summary>
+
+We used multichannel analysis of surface waves (MASW), seismic refraction, horizontal-to-vertical (H/V) spectral ratios and electrical resistivity tomography (ERT). We processed field signals in Python and interpreted the results using a geological map, a seismic section, a 2D electrical resistivity model and a 1D shear-wave velocity profile.
+
+</details>
+
+### Induced Seismicity in Geothermal Systems
+*Student research project · September 2022 – June 2023*
+
+I used Ansys Workbench to model daily changes in subsurface temperature during fluid injection. I compared how temperature and permeability changed across porous media as part of a study of induced seismicity in geothermal systems.
+
+### Microearthquake Detection in Geothermal Systems
+*Internship project · July – September 2022*
+
+- Cleaned and preprocessed seismic recordings from Türkiye’s Disaster and Emergency Management Authority (AFAD) in MATLAB.
+- Developed a **Python event detector** that flags potential microearthquakes by comparing short-term and long-term signal averages (STA/LTA).
+- Created geological maps covering **200 km²** of the study area.
+
+## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-E86E31?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-
-### 📊 Data Analysis & Machine Learning
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Methods:** Exploratory data analysis, regression, clustering, feature engineering, dimensionality reduction and model evaluation.
-
-### 🌍 GIS & Spatial Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-3979A8?style=flat-square)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat-square&logo=esri&logoColor=white)
-![OSMnx](https://img.shields.io/badge/OSMnx-478B56?style=flat-square)
-![NetworkX](https://img.shields.io/badge/NetworkX-4F6A92?style=flat-square)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=folium&logoColor=white)
-
-**Methods:** Spatial queries, network analysis, graph topology, interactive mapping and geospatial visualization.
-
-### 📷 Image Processing & Computer Vision
-
+![PostGIS](https://img.shields.io/badge/PostGIS-326891?style=flat-square)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit--image](https://img.shields.io/badge/scikit--image-3879A5?style=flat-square)
-
-**Methods:** Image transformations, feature correspondence, camera geometry, epipolar geometry and triangulation.
-
-### ⚙️ Development Tools & Workflows
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Practices:** Version control, pull requests, CI, technical documentation and reproducible development environments.
-
-## Selected Projects
-
-| Project | Focus |
+| Area | Tools and methods |
 | :--- | :--- |
-| **[Data Structures & Algorithms](https://github.com/Kaan-ye/Data-Structure-and-Algorirthms-in-Python-Java-and-C-)** | Algorithmic problem solving and comparative learning in Python, Java and C++ |
-| **Urban Network Explorer** | Urban road network analysis and interactive geospatial analytics |
-| **Road Hazard Mapping & Analysis** | Full-stack GIS application and spatial data visualization |
-| **DSA Atlas** | Interactive graph, routing and navigation experiments |
-| **Machine Learning Studies** | Regression, model evaluation and exploratory data analysis |
-| **Photogrammetric Computer Vision** | Feature matching, projective geometry and 3D reconstruction |
+| **Data analysis and modeling** | Python, NumPy, pandas, scikit-learn, Matplotlib, Jupyter, MATLAB |
+| **Geospatial engineering** | SQL, PostgreSQL, PostGIS, QGIS, ArcGIS, OSMnx, NetworkX, Folium |
+| **Computer vision** | OpenCV, scikit-image, feature matching, epipolar geometry, triangulation |
+| **Web applications** | FastAPI, TypeScript, JavaScript, HTML, CSS, Leaflet |
+| **Development** | Git, GitHub Actions, Docker, automated tests, code review |
 
-Additional academic and personal projects will be linked here as they become available.
-
-[Explore my public repositories →](https://github.com/Kaan-ye?tab=repositories)
-
-## Education
-
-| Degree | University |
-| :--- | :--- |
-| **M.Sc. in Geodesy and Geoinformation Science** | Technische Universität Berlin, Germany |
-| **B.Sc. in Geophysical Engineering** | Istanbul Technical University, Türkiye |
-
-**Selected academic coursework:** GeoDatabases, Distributed GIS, Photogrammetric Computer Vision, Stereo Image Processing and Geographic Information Systems.
-
-## Currently Exploring
-
-- **Machine Learning & AI:** Deep learning, neural networks and applied model development.
-- **Computer Vision:** Digital image processing, multi-view geometry and visual perception.
-- **Algorithms & C++:** Data structures, graph algorithms, complexity analysis and performance-oriented programming.
-- **Geospatial Engineering:** Routing, navigation systems, spatial analytics and urban networks.
-
-## Languages
-
-| Language | Proficiency |
-| :--- | :--- |
-| 🇹🇷 Turkish | Native |
-| 🇬🇧 English | Fluent |
-| 🇩🇪 German | B1 · Progressing toward B2 |
+**Languages** · Turkish (native) · English (fluent) · German (B1, working toward B2)
 
 ---
 
 <p align="center">
-  <strong>Let's connect.</strong><br>
-  I am interested in connecting with engineers and researchers working in software, data, geospatial technologies and artificial intelligence.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kaan-yigit-ertem/"><img src="https://img.shields.io/badge/LinkedIn-Kaan_Yiğit_Ertem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Kaan Yiğit Ertem on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/kaan-yigit-ertem/">Connect on LinkedIn</a> ·
+  <a href="https://github.com/Kaan-ye?tab=repositories">Browse all repositories</a>
 </p>
