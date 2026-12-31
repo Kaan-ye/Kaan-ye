@@ -45,9 +45,9 @@ My academic and personal work extends across machine learning, computer vision, 
 
 | Organization | Position | Location | Period |
 | :--- | :--- | :--- | :--- |
-| **HERE Technologies** | Working Student · Software & Data Engineering | Berlin, Germany | Approx. 1.5 years |
-| **General Directorate of Highways (KGM)** | Summer Intern | Trabzon, Türkiye | Jul 2023 |
-| **GFZ Potsdam** | Engineering Intern | Potsdam, Germany | 2022 |
+| **HERE Technologies** | Working Student · Software & Data Engineering | Berlin, Germany | Jully 2025 - September 2026 |
+| **General Directorate of Highways (KGM)** | Summer Intern | Trabzon, Türkiye | Jul 2023- August 2023  |
+| **GFZ Potsdam** | Engineering Intern | Potsdam, Germany | Jully 2022 - September 2022 |
 
 ### HERE Technologies
 **Working Student · Software & Data Engineering**  
